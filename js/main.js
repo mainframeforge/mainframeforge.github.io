@@ -102,4 +102,3 @@ export async function notifyInteraction(elementName) {
 }
 
 registerEventListener(document, 'DOMContentLoaded', notifySystemVisit);
-

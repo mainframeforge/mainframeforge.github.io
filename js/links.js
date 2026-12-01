@@ -256,4 +256,3 @@ registerEventListener(document, ON_DOM_CONTENT_LOADED, () => {
 
   initializeDynamicLinks();
 });
-
