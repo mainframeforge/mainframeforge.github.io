@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Removed
 
 - Remove default docs label from issues templates (#69).
+- Remove the compliance protocols section from the README.md (#57).
 
 ## [0.2.0] - 2026-05-04
 
