@@ -7,9 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add the latest tag update GitHub workflow (#57).
+
+### Changed
+
+- Sync issue and pull request templates with the latest standard (#57).
+
 ### Removed
 
 - Remove default docs label from issues templates (#69).
+- Remove the compliance protocols section from the README.md (#57).
 
 ## [0.2.0] - 2026-05-04
 
@@ -96,4 +105,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [0.1.2]: https://github.com/mainframeforge/mainframeforge.github.io/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/mainframeforge/mainframeforge.github.io/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/mainframeforge/mainframeforge.github.io/releases/tag/v0.1.0
-
